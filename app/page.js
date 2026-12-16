@@ -1,15 +1,17 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import Counter from "./Counter";
 
 export default function Home() {
   return (
     <div className={styles.page}>
-      <main className={styles.main}>
+     <Counter />
+     <main className={styles.main}>
         <ul>
          <li>Save and see your changes instantly.</li>
          <li>こんにちは</li>
-       </ul>
-       
+        </ul>
+
         <Image
           className={styles.logo}
           src="/next.svg"
