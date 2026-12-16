@@ -5,6 +5,11 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
+        <ul>
+         <li>Save and see your changes instantly.</li>
+         <li>こんにちは</li>
+       </ul>
+       
         <Image
           className={styles.logo}
           src="/next.svg"
